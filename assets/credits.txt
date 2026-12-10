@@ -1,0 +1,28 @@
+logo.jpeg, flyer.jpeg - our own
+
+leader photos from wikimedia commons (government of india open data licence)
+pm-modi.jpg   https://commons.wikimedia.org/wiki/File:Official_Photograph_of_Prime_Minister_Narendra_Modi_Portrait.png
+cm-naidu.jpg  https://commons.wikimedia.org/wiki/File:The_portrait_of_CM_Shri_Nara_Chandrababu_Naidu.jpg
+
+brand and bank logos (only used to show the brands we install and the banks we work with)
+sbi.svg, union-bank.svg, canara-bank.svg, hdfc-bank.svg, tata-power-solar.png  - wikimedia commons
+vikram-solar.svg, v-guard.svg  - en.wikipedia.org
+waaree.webp       waaree.com
+adani-solar.png   adanisolar.com
+luminous.svg      luminousindia.com
+renew.svg         renew.com
+renewsys.png      renewsysworld.com
+pahal-solar.jpg   pahalsolar.com
+exide.png         exideindustries.com
+microtek.svg      microtek.in
+
+stock photos from pexels.com (free to use, pexels license). replace with our own photos later
+hero.jpg                   https://www.pexels.com/photo/38804912/
+about.jpg                  https://www.pexels.com/photo/11644973/
+installation.jpg           https://www.pexels.com/photo/6158914/
+work/home-terrace.jpg      https://www.pexels.com/photo/13963757/
+work/home-rooftop.jpg      https://www.pexels.com/photo/14673396/
+work/commercial-roof.jpg   https://www.pexels.com/photo/6961122/
+work/factory-roof.jpg      https://www.pexels.com/photo/8782730/
+work/house-sloped-roof.jpg https://www.pexels.com/photo/37083400/
+work/apartment-roof.jpg    https://www.pexels.com/photo/38171120/

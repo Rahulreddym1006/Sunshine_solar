@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Sunshine Solar Solutions, Vijayawada</title>
+  <meta name="description" content="Call, WhatsApp or send an enquiry to Sunshine Solar Solutions, Gunadala, Vijayawada for a free rooftop solar site visit.">
+  <link rel="icon" href="assets/logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="contact">
+
+  <header id="header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+        <h1>Contact Us</h1>
+        <p>Call, WhatsApp or send us your details. We usually reply the same day.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-cards">
+          <a href="#" class="contact-card call phone-link">
+            <i class="fa-solid fa-phone"></i>
+            <h3>Call Us</h3>
+            <p class="phone-text"></p>
+          </a>
+          <a href="#" class="contact-card whatsapp whatsapp-link" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+            <h3>WhatsApp</h3>
+            <p class="whatsapp-text"></p>
+          </a>
+          <a href="#" class="contact-card insta insta-link" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+            <h3>Instagram</h3>
+            <p class="insta-text"></p>
+          </a>
+          <a href="#" class="contact-card mail mail-link">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Email</h3>
+            <p class="mail-text"></p>
+          </a>
+        </div>
+
+        <div class="contact-grid" id="enquiry">
+          <div class="form-card">
+            <h3>Send us an enquiry</h3>
+            <p>Fill in your details and we will call you back with a free quote.</p>
+
+            <form class="enquiry-form">
+              <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off">
+              <input type="hidden" name="form" value="Enquiry (contact page)">
+
+              <div class="form-row">
+                <div>
+                  <label for="name">Your Name <span class="required">*</span></label>
+                  <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+                <div>
+                  <label for="phone">Phone Number <span class="required">*</span></label>
+                  <input type="tel" id="phone" name="phone" placeholder="10 digit mobile number" pattern="[0-9+ ]{10,15}" title="Please enter a valid phone number" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div>
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com">
+                </div>
+                <div>
+                  <label for="area">Area / Village <span class="required">*</span></label>
+                  <input type="text" id="area" name="area" placeholder="Eg. Gunadala, Vijayawada" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div>
+                  <label for="property">Where do you want solar?</label>
+                  <select id="property" name="property">
+                    <option>House</option>
+                    <option>Apartment</option>
+                    <option>Shop / Office</option>
+                    <option>School / Hospital</option>
+                    <option>Factory</option>
+                    <option>Farm</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="size">System size</label>
+                  <select id="size" name="size">
+                    <option>Not sure</option>
+                    <option>1 kW</option>
+                    <option>2 kW</option>
+                    <option>3 kW</option>
+                    <option>4 - 5 kW</option>
+                    <option>Above 5 kW</option>
+                  </select>
+                </div>
+              </div>
+
+              <label for="bill">Monthly current bill (₹)</label>
+              <input type="number" id="bill" name="bill" placeholder="Eg. 2500" min="0">
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Anything else you want to tell us"></textarea>
+
+              <div class="form-buttons">
+                <button type="submit" class="btn">Send Enquiry <i class="fa-solid fa-paper-plane"></i></button>
+                <button type="button" class="btn btn-green" onclick="sendOnWhatsapp(this)"><i class="fa-brands fa-whatsapp"></i> Send on WhatsApp</button>
+              </div>
+              <p class="form-msg"></p>
+            </form>
+          </div>
+
+          <div class="contact-info">
+            <h3>Visit our office</h3>
+            <p><i class="fa-solid fa-location-dot"></i> <span class="address-text"></span></p>
+            <p><i class="fa-solid fa-user"></i> <span>Proprietor: <span class="owner-text"></span></span></p>
+            <p><i class="fa-solid fa-receipt"></i> <span>GSTIN: <span class="gst-text"></span></span></p>
+            <iframe id="map" class="map" title="Our location on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/works.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
