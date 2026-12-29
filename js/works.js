@@ -8,7 +8,7 @@ const works = [
   {
     title: "3 kW Home Rooftop",
     type: "home",
-    place: "Gunadala, Vijayawada",
+    place: "Poornanandapet, Gandhinagar, Vijayawada",
     size: "3 kW",
     date: "Nov 2026",
     photo: "assets/work/firstwork.png",
