@@ -11,7 +11,7 @@ const works = [
     place: "Gunadala, Vijayawada",
     size: "3 kW",
     date: "Nov 2026",
-    photo: "assets/work/home-terrace.jpg",
+    photo: "assets/work/firstwork.png",
     about: "On-grid system on a flat terrace, done under PM Surya Ghar with the full subsidy."
   },
   // {
